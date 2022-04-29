@@ -6,7 +6,7 @@ The linting task checks if `rustfmt` was run and that no clippy warnings are pre
 
 ## Dependencies
 
-This tasks use [`complicense](https://github.com/stepfunc/complicense) to generate `dependencies.json` and `dependencies.txt`, listing all the dependencies license and checking that no unwanted licenses are introduced. The `dependencies.txt` is included in every package.
+This tasks use [`complicense`](https://github.com/stepfunc/complicense) to generate `dependencies.json` and `dependencies.txt`, listing all the dependencies license and checking that no unwanted licenses are introduced. The `dependencies.txt` is included in every package.
 
 Note that `Cargo.lock` is now commited into each repositories.
 
